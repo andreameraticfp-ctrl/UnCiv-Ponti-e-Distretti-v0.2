@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Chiatta da ponte",
+    "unitType": "Civilian Water",
+    "cost": 45,
+    "movement": 3,
+    "strength": 0,
+    "requiredTech": "The Wheel",
+    "uniques": [
+      "Can build [Ponte marino] improvements on tiles",
+      "Cannot enter ocean tiles <before discovering [Astronomy]>",
+      "Uncapturable"
+    ]
+  }
+]

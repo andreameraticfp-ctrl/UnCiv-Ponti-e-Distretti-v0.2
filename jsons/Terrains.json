@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Ponte ibrido",
+    "type": "NaturalWonder",
+    "turnsInto": "Hill",
+    "unbuildable": false,
+    "occursOn": [
+      "Coast"
+    ],
+    "weight": 0
+  }
+]
